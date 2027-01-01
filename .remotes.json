@@ -1,0 +1,8 @@
+[
+  {
+    "package": "nat.utils",
+    "url": "https://github.com/natverse/nat.utils",
+    "via": ["nat"],
+    "from": "nat"
+  }
+]
